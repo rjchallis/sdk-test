@@ -1,0 +1,13 @@
+index: taxon
+attributes:
+  - name: genome_size
+
+excludeAncestral:
+  - genome_size
+
+report: histogram
+x: genome_size
+rank: species
+display:
+  title: Genome size
+  width: 800

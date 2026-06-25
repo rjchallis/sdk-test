@@ -1,0 +1,6 @@
+- index: taxon
+  taxa: ["Eukaryota"]
+  taxon_filter_type: tree
+  rank: genus
+  exclude_descendant:
+    - assembly_span
